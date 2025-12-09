@@ -1,0 +1,279 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="center"
+        android:background="@drawable/container_bg"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="25dp">
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@color/black"
+                android:src="@drawable/login_accountcircle"
+                android:visibility="gone"/>
+            <!-- Username Label -->
+            <TextView
+                android:id="@+id/tvUsernameLabel"
+                android:layout_width="228dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="25dp"
+                android:text="Username"
+                android:textAlignment="viewEnd"
+                android:textColor="@color/black"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+            <EditText
+                android:id="@+id/etName"
+                android:layout_width="300dp"
+                android:layout_height="50dp"
+                android:padding="10dp"
+                android:background="@drawable/round_background"
+                android:inputType="text" />
+
+            <ImageButton
+                android:id="@+id/btnClearName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Clear name"
+                android:visibility="gone"
+                android:src="@android:drawable/ic_menu_close_clear_cancel" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp"
+            android:gravity="center">
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/jobrole_logo"
+                android:visibility="gone"/>
+            <TextView
+                android:id="@+id/roleLabel"
+                android:layout_width="228dp"
+                android:layout_height="wrap_content"
+                android:textAlignment="viewEnd"
+                android:layout_marginEnd="25dp"
+                android:text="Job Role"
+                android:textColor="@color/black"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+            <EditText
+                android:id="@+id/etRole"
+                android:layout_width="300dp"
+                android:layout_height="50dp"
+                android:padding="10dp"
+                android:background="@drawable/round_background"
+                android:inputType="text" />
+
+            <ImageButton
+                android:id="@+id/btnClearRole"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Clear name"
+                android:visibility="gone"
+                android:src="@android:drawable/ic_menu_close_clear_cancel" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp"
+            android:gravity="center">
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/idnumber_logo"
+                android:visibility="gone"/>
+            <TextView
+                android:id="@+id/idNumberLabel"
+                android:layout_width="228dp"
+                android:layout_height="wrap_content"
+                android:textAlignment="viewEnd"
+                android:layout_marginEnd="25dp"
+                android:text="ID Number"
+                android:textColor="@color/black"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etIdNumber"
+                android:layout_width="300dp"
+                android:layout_height="50dp"
+                android:padding="10dp"
+                android:background="@drawable/round_background"
+                android:inputType="text" />
+
+            <ImageButton
+                android:id="@+id/btnClearId"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Clear name"
+                android:visibility="gone"
+                android:src="@android:drawable/ic_menu_close_clear_cancel" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp"
+            android:gravity="center">
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/password_logo"
+                android:visibility="gone"/>
+            <TextView
+                android:id="@+id/passwordLabel"
+                android:layout_width="228dp"
+                android:layout_height="wrap_content"
+                android:textAlignment="viewEnd"
+                android:layout_marginEnd="25dp"
+                android:text="Set Password"
+                android:textColor="@color/black"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etPassword"
+                android:layout_width="300dp"
+                android:layout_height="50dp"
+                android:padding="10dp"
+                android:background="@drawable/round_background"
+                android:inputType="textPassword"  />
+
+            <ImageButton
+                android:id="@+id/btnShowPassword"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@android:color/black"
+                android:contentDescription="Show Password"
+                android:src="@drawable/show_password"
+                android:visibility="gone" />
+
+            <ImageButton
+                android:id="@+id/btnClearPassword"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Clear name"
+                android:visibility="gone"
+                android:src="@android:drawable/ic_menu_close_clear_cancel" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp"
+            android:gravity="center">
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/confirmpassword_logo"
+                android:visibility="gone"/>
+            <TextView
+                android:id="@+id/confirmPasswordLabel"
+                android:layout_width="228dp"
+                android:layout_height="wrap_content"
+                android:textAlignment="viewEnd"
+                android:layout_marginEnd="25dp"
+                android:text="Confirm Password"
+                android:textColor="@color/black"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/etConfirmPassword"
+                android:layout_width="300dp"
+                android:layout_height="50dp"
+                android:padding="10dp"
+                android:background="@drawable/round_background"
+                android:inputType="textPassword"  />
+
+            <ImageButton
+                android:id="@+id/btnShowConfirmPassword"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@android:color/black"
+                android:contentDescription="Show Password"
+                android:visibility="gone"
+                android:src="@drawable/show_password" />
+
+
+            <ImageButton
+                android:id="@+id/btnClearConfirmPassword"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Clear name"
+                android:visibility="gone"
+                android:src="@android:drawable/ic_menu_close_clear_cancel" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp"
+            android:gravity="center">
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/authentication_logo"
+                android:visibility="gone"/>
+            <TextView
+                android:id="@+id/authPasswordLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAlignment="viewEnd"
+                android:layout_marginEnd="25dp"
+                android:text="Authentication Password"
+                android:textColor="@color/black"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+            <EditText
+                android:id="@+id/etAuthPassword"
+                android:layout_width="300dp"
+                android:layout_height="50dp"
+                android:padding="10dp"
+                android:inputType="textPassword"
+                android:background="@drawable/round_background" />
+
+            <ImageButton
+                android:id="@+id/btnClearAuthPassword"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Clear name"
+                android:visibility="gone"
+                android:src="@android:drawable/ic_menu_close_clear_cancel" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnCreateUser"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="25dp"
+            android:text="Create User" />
+    </LinearLayout>
+</FrameLayout>

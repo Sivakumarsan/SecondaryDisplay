@@ -1,0 +1,86 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/application_bg">
+
+    <!-- Top-left Image -->
+    <ImageView
+        android:id="@+id/imageTopLeft"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="45dp"
+        android:layout_marginStart="35dp"
+        android:src="@drawable/bhabha_atomic_research_centre_logo" />
+
+    <!-- Top-Right Layout -->
+    <LinearLayout
+        android:id="@+id/gdlogoLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="top|end"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="16dp">
+
+        <ImageView
+            android:id="@+id/imageTopRight"
+            android:layout_width="309dp"
+            android:layout_height="294dp"
+            android:layout_marginTop="-55dp"
+            android:src="@drawable/logo_svg_for_bio_alpha" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="General Datum"
+            android:fontFamily="@font/coopbl"
+            android:textColor="#27AC49"
+            android:textSize="30sp"
+            android:layout_marginStart="45dp"
+            android:layout_marginTop="-120dp"/>
+    </LinearLayout>
+
+    <!-- Main Content -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:id="@+id/statusTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Initializing..."
+            android:textSize="18sp"
+            android:textColor="@android:color/white"
+            android:layout_marginTop="20dp"
+            android:gravity="center"
+            android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+
+    <!-- Loading Overlay -->
+    <LinearLayout
+        android:id="@+id/loadingLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <ProgressBar
+            android:id="@+id/progress_circular"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:indeterminateTint="@color/violet_bg"
+            android:indeterminate="true" />
+
+        <TextView
+            android:id="@+id/textview"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="System Initializing..."
+            android:textSize="18sp"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="10dp" />
+    </LinearLayout>
+
+</FrameLayout>

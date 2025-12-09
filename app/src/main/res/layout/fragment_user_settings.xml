@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="@dimen/userSettings_parent_padding">
+
+    <!-- Settings Container -->
+    <LinearLayout
+        android:id="@+id/SettingContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/rpm_containerbg"
+        android:orientation="vertical"
+        android:padding="@dimen/userSettings_container_padding"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- User Actions Label -->
+        <TextView
+            android:id="@+id/userActionsLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="User Actions"
+            android:textColor="@color/white"
+            android:textSize="@dimen/userSettings_text_size"
+            android:visibility="gone"
+            android:textStyle="bold" />
+
+        <!-- Show Sample Log Button -->
+
+        <!-- Change User Password Button -->
+        <Button
+            android:id="@+id/showSampleLogButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/userSettings_margin_horizontal"
+            android:layout_marginTop="@dimen/userSettings_margin_vertical"
+            android:layout_marginEnd="@dimen/userSettings_margin_horizontal"
+            android:background="@drawable/rectangle_border"
+            android:padding="@dimen/userSettings_button_padding"
+            android:text="Show Sample Log"
+            android:textSize="@dimen/userSettings_text_size"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/changePasswordButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/userSettings_margin_horizontal"
+            android:layout_marginTop="@dimen/userSettings_margin_vertical"
+            android:layout_marginEnd="@dimen/userSettings_margin_horizontal"
+            android:background="@drawable/rectangle_border"
+            android:padding="@dimen/userSettings_button_padding"
+            android:text="Change User Password"
+            android:textSize="@dimen/userSettings_text_size"
+            android:textStyle="bold" />
+
+        <!-- Export Button -->
+        <Button
+            android:id="@+id/exportButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/userSettings_margin_horizontal"
+            android:layout_marginTop="@dimen/userSettings_margin_vertical"
+            android:layout_marginEnd="@dimen/userSettings_margin_horizontal"
+            android:background="@drawable/rectangle_border"
+            android:padding="@dimen/userSettings_button_padding"
+            android:text="Export data"
+            android:textSize="@dimen/userSettings_text_size"
+            android:textStyle="bold" />
+
+        <!-- Logout Button -->
+        <Button
+            android:id="@+id/logOutButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/userSettings_margin_horizontal"
+            android:layout_marginTop="@dimen/userSettings_margin_vertical"
+            android:layout_marginEnd="@dimen/userSettings_margin_horizontal"
+            android:layout_marginBottom="@dimen/userSettings_margin_vertical"
+            android:background="@drawable/rectangle_border"
+            android:padding="@dimen/userSettings_button_padding"
+            android:text="Log Out"
+            android:textSize="@dimen/userSettings_text_size"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

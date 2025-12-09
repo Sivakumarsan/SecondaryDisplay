@@ -1,0 +1,18 @@
+<!-- res/drawable/vertical_progress_drawable.xml -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background of the progress bar -->
+    <item android:id="@android:id/background">
+        <shape>
+            <solid android:color="#E0E0E0"/> <!-- Light gray background -->
+        </shape>
+    </item>
+
+    <!-- Progress fill (Gas-filling effect) -->
+    <item android:id="@android:id/progress">
+        <clip android:clipOrientation="vertical" android:gravity="top">
+            <shape>
+                <solid android:color="#00FF00"/> <!-- Green for gas filling -->
+            </shape>
+        </clip>
+    </item>
+</layer-list>

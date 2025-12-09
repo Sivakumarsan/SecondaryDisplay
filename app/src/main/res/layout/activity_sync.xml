@@ -1,0 +1,310 @@
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/application_bg">
+
+    <!-- Top-left Image -->
+    <ImageView
+        android:id="@+id/imageTopLeft"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/bhabha_atomic_research_centre_logo"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="45dp"
+        android:layout_marginStart="35dp" />
+
+    <LinearLayout
+        android:id="@+id/title2Layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="30dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="@+id/btnBrightness"
+        app:layout_constraintTop_toTopOf="@+id/btnBrightness">
+
+        <!-- Larger Title -->
+        <TextView
+            android:id="@+id/title2Top"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/montserrat_bold"
+            android:gravity="center"
+            android:text="@string/barc_tag"
+            android:textColor="@color/dark_blue"
+            android:textSize="30sp"
+            android:textStyle="bold" /> <!-- BI\u2622 αLPHA SUPREME -->
+
+        <!-- Smaller Subtitle -->
+        <TextView
+            android:id="@+id/title2Bottom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/montserrat_bold"
+            android:gravity="center"
+            android:text="@string/gd_tag"
+            android:textColor="@color/dark_blue"
+            android:textSize="28sp"
+            android:textStyle="normal" />
+    </LinearLayout>
+
+    <!-- Top-left Image -->
+    <!-- Centered Outer Layout -->
+    <LinearLayout
+        android:id="@+id/logo_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:id="@+id/logo"
+            android:layout_width="536dp"
+            android:layout_height="288dp"
+            android:layout_marginTop="-60dp"
+            android:src="@drawable/final_testing_colour__2_" />
+
+        <TextView
+            android:id="@+id/titleBottom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/montserrat_bold"
+            android:gravity="center"
+            android:visibility="gone"
+            android:layout_marginTop="-50dp"
+            android:text="@string/product_tag"
+            android:textColor="@color/dark_blue"
+            android:textSize="20sp" />
+
+    </LinearLayout>
+
+
+    <!--    <LinearLayout-->
+    <!--        android:id="@+id/titleLayout"-->
+    <!--        android:layout_width="wrap_content"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:gravity="center"-->
+    <!--        android:orientation="vertical"-->
+    <!--        app:layout_constraintBottom_toTopOf="@+id/constraintLayout"-->
+    <!--        app:layout_constraintEnd_toEndOf="parent"-->
+    <!--        app:layout_constraintStart_toStartOf="parent">-->
+
+    <!--        &lt;!&ndash;        &lt;!&ndash; Larger Title &ndash;&gt;&ndash;&gt;-->
+    <!--        &lt;!&ndash;        <TextView&ndash;&gt;-->
+    <!--        &lt;!&ndash;            android:id="@+id/titleTop"&ndash;&gt;-->
+    <!--        &lt;!&ndash;            android:layout_width="wrap_content"&ndash;&gt;-->
+    <!--        &lt;!&ndash;            android:layout_height="wrap_content"&ndash;&gt;-->
+    <!--        &lt;!&ndash;            android:fontFamily="@font/leaguespartan_bold"&ndash;&gt;-->
+    <!--        &lt;!&ndash;            android:gravity="center_vertical"&ndash;&gt;-->
+    <!--        &lt;!&ndash;            android:text="@string/bio_alpha_supreme"&ndash;&gt;-->
+    <!--        &lt;!&ndash;            android:textColor="@color/black"&ndash;&gt;-->
+    <!--        &lt;!&ndash;            android:textSize="40sp"&ndash;&gt;-->
+    <!--        &lt;!&ndash;            android:textStyle="bold" /> &lt;!&ndash; BI\u2622 αLPHA SUPREME &ndash;&gt;&ndash;&gt;-->
+
+    <!--        &lt;!&ndash; Smaller Subtitle &ndash;&gt;-->
+    <!--        <TextView-->
+    <!--            android:id="@+id/titleBottom"-->
+    <!--            android:layout_width="wrap_content"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:fontFamily="@font/montserrat_bold"-->
+    <!--            android:gravity="center"-->
+    <!--            android:text="@string/product_tag"-->
+    <!--            android:textColor="@color/dark_blue"-->
+    <!--            android:textSize="20sp" />&lt;!&ndash; Semi-transparent &ndash;&gt;-->
+    <!--    </LinearLayout>-->
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/logo_bar">
+
+        <!-- Login Card -->
+        <LinearLayout
+            android:layout_width="500dp"
+            android:layout_height="wrap_content"
+            android:elevation="50dp"
+            android:orientation="vertical"
+            android:translationZ="50dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <!-- Middle Layout for Login Elements -->
+            <LinearLayout
+                android:id="@+id/middleLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/login_rounded_bg"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="5dp">
+
+                <!-- Login Button -->
+                <Button
+                    android:id="@+id/syncData"
+                    android:layout_width="213dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="20dp"
+                    android:background="@drawable/round_background"
+                    android:backgroundTint="@color/lavendar"
+                    android:padding="10dp"
+                    android:text="Sync DATA"
+                    android:textColor="@color/white"
+                    android:textSize="25sp"
+                    android:textStyle="bold" />
+
+                <!-- Login Button -->
+                <Button
+                    android:id="@+id/btnLogin"
+                    android:layout_width="213dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="20dp"
+                    android:background="@drawable/round_background"
+                    android:backgroundTint="@color/lavendar"
+                    android:padding="10dp"
+                    android:text="Enter"
+                    android:textColor="@color/white"
+                    android:textSize="25sp"
+                    android:textStyle="bold" />
+
+                <!-- Username Section with Label -->
+                <CheckBox
+                    android:id="@+id/checkboxprimary"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:checked="true"
+                    android:text="Set as primary"
+                    android:textColor="@color/black"
+                    android:textSize="25sp"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Top-Right Layout -->
+    <LinearLayout
+        android:id="@+id/gdlogoLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_alignParentTop="true"
+
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp">
+
+        <ImageView
+            android:id="@+id/imageTopRight"
+            android:layout_width="309dp"
+            android:layout_height="294dp"
+            android:src="@drawable/logo_svg_for_bio_alpha"
+            android:layout_marginTop="-65dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="General Datum"
+            android:layout_marginStart="45dp"
+            android:layout_marginTop="-120dp"
+            android:fontFamily="@font/coopbl"
+            android:textColor="#27AC49"
+            android:textSize="30sp"/>
+    </LinearLayout>
+    <!-- Brightness Slider Container -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/brightnessCard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="8dp"
+        android:background="@color/violet_bg"
+        android:rotation="-90"
+        android:visibility="gone"
+        android:padding="16dp"
+        app:layout_constraintBottom_toTopOf="@id/btnBrightness"
+        app:layout_constraintStart_toStartOf="@+id/btnBrightness"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/btnBrightness">
+
+        <!-- Vertical LinearLayout to stack the SeekBar and ImageButton -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <!-- Brightness SeekBar -->
+            <SeekBar
+                android:id="@+id/brightnessSeekBar"
+                android:layout_width="450dp"
+                android:layout_height="40dp"
+                android:max="255"
+                android:thumbOffset="1dp"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:background="@color/navy_blue"
+                android:padding="10dp"
+                android:progressDrawable="@drawable/seekbar_progress"
+                android:thumb="@drawable/seekbar_thumb" />
+
+            <!-- Date and Time Button -->
+            <ImageButton
+                android:id="@+id/screensaverButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/baseline_lock_24"
+                app:cardCornerRadius="12dp"
+                android:rotation="90" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+    <ImageButton
+        android:id="@+id/userCreate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:layout_marginEnd="40dp"
+        android:background="@drawable/circular_background"
+        app:backgroundTint="@color/lavendar"
+        android:padding="15dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:src="@drawable/baseline_person_add_alt_24"/>
+    <!-- Floating Action Button -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/btnBrightness"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:layout_marginEnd="40dp"
+        android:src="@drawable/baseline_brightness_6_24"
+        app:backgroundTint="@color/lavendar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+    <!-- Overlay to detect outside clicks -->
+    <View
+        android:id="@+id/brightnessOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent"
+        android:visibility="gone"/>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

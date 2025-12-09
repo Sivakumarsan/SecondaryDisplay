@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Color when checked (white or light color for the track) -->
+    <item android:color="@android:color/white" android:radius="12dp" android:state_checked="true" />
+    <!-- Color when unchecked (default or grayish color) -->
+    <item android:color="@android:color/white" android:radius="12dp"  />
+</selector>

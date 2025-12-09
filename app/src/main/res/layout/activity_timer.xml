@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_bio_alpha"
+    android:padding="16dp">
+
+    <!-- Logo on the top left -->
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="700dp"
+        android:layout_height="250dp"
+        android:layout_marginStart="-230dp"
+        android:layout_marginTop="-86dp"
+        android:src="@drawable/logo_no_background"
+        android:visibility="gone"/> <!-- Replace with your app logo drawable -->
+
+    <!-- Title at the top center -->
+    <TextView
+        android:id="@+id/pageTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp"
+        android:text="Helium Settings"
+        android:textSize="30sp"
+        android:textColor="@android:color/black"
+        android:textStyle="bold" />
+
+    <!-- Real-time Date and Time at the top right -->
+    <TextView
+        android:id="@+id/dateTimeTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="16dp"
+        android:textSize="18sp"
+        android:textColor="@android:color/black"
+        android:text="Loading time..." />
+
+    <!-- Vertical menu with four icons on the left side -->
+    <LinearLayout
+        android:id="@+id/verticalMenu"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_below="@id/pageTitle"
+        android:orientation="vertical"
+        android:layout_marginTop="40dp"
+        android:layout_marginStart="20dp"
+        android:gravity="center_horizontal">
+
+        <!-- First icon (Helium Settings) -->
+        <ImageButton
+            android:id="@+id/iconHeliumSettings"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:src="@drawable/helium_settings"
+            android:contentDescription="@string/helium_settings"
+            android:background="@drawable/helium_settings_hlbg"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Second icon (System Settings) -->
+        <ImageButton
+            android:id="@+id/iconSystemSettings"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:src="@drawable/device_configuration"
+            android:contentDescription="@string/system_settings"
+            android:background="?android:attr/selectableItemBackground"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Third icon (Irradiation Settings) -->
+        <ImageButton
+            android:id="@+id/iconIrradiationSettings"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:src="@drawable/exposure_settings"
+            android:contentDescription="@string/irradiation_settings"
+            android:background="?android:attr/selectableItemBackground"
+            android:layout_marginBottom="20dp"
+            android:visibility="gone"/>
+
+        <!-- Fourth icon (User Settings) -->
+        <ImageButton
+            android:id="@+id/iconUserSettings"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:src="@drawable/user_settings"
+            android:contentDescription="@string/user_settings"
+            android:background="?android:attr/selectableItemBackground" />
+    </LinearLayout>
+
+    <!-- Center container for massflow settings and progress bar -->
+    <LinearLayout
+        android:id="@+id/centerContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <!-- Massflow settings container -->
+        <LinearLayout
+            android:id="@+id/massflowContainer"
+            android:layout_width="300dp"
+            android:layout_height="230dp"
+            android:layout_marginEnd="50dp"
+            android:background="@drawable/rpm_containerbg"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/massflowsettings"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/flow_rate_l_min"
+                android:textSize="24sp"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"
+                android:gravity="center" />
+
+            <!-- RPM1 settings -->
+            <LinearLayout
+                android:id="@+id/RPM1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <EditText
+                    android:id="@+id/sendText1"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:cursorVisible="false"
+                    android:inputType="number"
+                    android:background="@drawable/button_background_open"
+                    android:text=""
+                    android:textAlignment="center"
+                    android:textSize="25sp" />
+                <!-- Next button -->
+                <Button
+                    android:id="@+id/setButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Set"
+                    android:visibility="visible"
+                    android:layout_marginLeft="30dp"
+                    android:layout_gravity="center" />
+            </LinearLayout>
+
+            <!-- Start button -->
+            <Button
+                android:id="@+id/startButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Start"
+                android:layout_gravity="center"
+                android:layout_marginTop="16dp" />
+
+        </LinearLayout>
+
+        <!-- Progress bar and timer container on the right side of massflow container -->
+        <LinearLayout
+            android:id="@+id/numberPickerAndProgressBarContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <!-- FrameLayout to overlay the timer on top of the progress bar -->
+            <FrameLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:padding="5dp"
+                android:background="@drawable/rectangle_border">
+
+                <!-- ProgressBar behind the timer -->
+                <ProgressBar
+                    android:id="@+id/progressBar"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="250dp"
+                    android:layout_height="300dp"
+                    android:progressDrawable="@drawable/vertical_progress"
+                    android:indeterminate="false"
+                    android:visibility="invisible" />
+
+                <!-- Timer TextView on top of the ProgressBar, centered -->
+                <TextView
+                    android:id="@+id/timerTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textSize="18sp"
+                    android:textColor="@android:color/black"
+                    android:layout_gravity="center"
+                    android:clickable="true"
+                    android:focusable="true" />
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+</RelativeLayout>

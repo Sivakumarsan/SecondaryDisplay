@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="80dp"
+    android:viewportWidth="120"
+    android:viewportHeight="80">
+
+    <!-- Forward arrow with a slightly taller stem -->
+    <path
+        android:fillColor="@color/lavendar"
+        android:pathData="M100,40 L70,0 L70,15 L20,15 L20,65 L70,65 L70,80 Z"/>
+</vector>

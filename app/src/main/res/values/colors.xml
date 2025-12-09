@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="Gd_blue">#80AFDB</color>
+    <color name="Gd_green">#7ED87E</color>
+    <color name="button_green">#7ED87E</color>
+    <color name="button_blue">#2196F3</color>
+    <color name="button_pale">#E0E0E0</color>
+    <color name="button_pressed">#757575</color>
+    <color name="button_red">#FF0000</color>
+    <color name="border_black">#2C2C2C</color>
+    <color name="violet_bg">#7F00FF</color>
+    <color name="font_color">#7A8B99</color>
+    <color name="olive_green">#1b4552</color>
+    <color name="lavendar">#272643</color>
+    <color name="navy_blue">#2c698d</color>
+    <color name="green">#4CAF50</color> <!-- Success -->
+    <color name="red">#F44336</color> <!-- Error -->
+    <color name="blue">#2196F3</color> <!-- Progress -->
+    <color name="light_gray">#D3D3D3</color> <!-- Background -->
+    <color name="helium_fill">#00FF00</color> <!--Used for helium filling-->
+    <color name="lighter_gray">#D3D3D3</color> <!--Light grey-->
+    <color name="dark_blue">#10375c</color>
+    <color name="start_button">#4CAF50</color>
+    <color name="stop_button">#F44336</color>
+    <color name="set_button">#3F51B5</color>
+    <color name="open_button">#009688</color>
+    <color name="close_button">#FFC107</color>
+</resources>

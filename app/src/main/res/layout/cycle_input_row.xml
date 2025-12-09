@@ -1,0 +1,49 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="4dp">
+
+    <TextView
+        android:id="@+id/operationLabel"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Exposure"
+        android:textSize="22sp"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/exposureTimeEdit"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:hint="HH:MM:SS"
+        android:gravity="center"
+        android:textSize="22sp"
+        android:inputType="none" />
+
+    <TextView
+        android:id="@+id/timeOffEdit"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:hint="HH:MM:SS"
+        android:gravity="center"
+        android:inputType="none"
+        android:textSize="22sp"
+        android:layout_marginStart="8dp" />
+
+    <ImageButton
+        android:id="@+id/rowActionButton"
+        android:layout_width="0dp"
+        android:layout_weight="0.3"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@android:drawable/ic_input_add"
+        android:contentDescription="Add/Delete"
+        android:padding="8dp"
+        android:layout_marginStart="8dp"
+        android:layout_gravity="center" />
+</LinearLayout>

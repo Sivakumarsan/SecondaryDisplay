@@ -1,0 +1,23 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Shadow Layer -->
+    <item>
+        <shape>
+            <corners android:radius="20dp" />
+            <gradient
+                android:startColor="#10000000"
+                android:endColor="#00000000"
+                android:angle="270"/>
+        </shape>
+    </item>
+
+    <!-- Main Rounded Rectangle -->
+    <item android:bottom="5dp" android:right="5dp" android:top="5dp" android:left="5dp"> <!-- Offset the rectangle for shadow effect -->
+        <shape>
+            <corners android:radius="16dp" />
+            <solid android:color="@color/white" /> <!-- Background color -->
+            <stroke
+                android:width="2dp"
+                android:color="@color/white" /> <!-- Optional border -->
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">G SOFT External Beta 3.0</string>
+    <string name="display_activity_label">Trial8</string>
+    <string name="enter_rpm1">Enter Source RPM</string>
+    <string name="enter_rpm2">Enter Collimator RPM</string>
+    <string name="auto">Auto</string>
+    <string name="manual">Manual</string>
+    <string name="source_motor_check">Source RPM</string>
+    <string name="collimator_motor_check">Collimator RPM</string>
+    <string name="mass_flow_controller_check">Helium flow rate</string>
+    <string name="system_settings">System Settings</string>
+    <string name="helium_settings">Helium Settings</string>
+    <string name="irradiation_settings">Irradiation Settings</string>
+    <string name="user_settings">User Settings</string>
+    <string name="flow_rate_l_min">Helium Flow rate (ml/min)</string>
+    <string name="system_status">System status</string>
+    <string name="select_exposure_time">Select Time</string>
+    <string name="enter_test_name">Enter Test Name</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="bio_alpha_supreme">BI\u2622 αLPHα SUPREME</string>
+    <string name="product_tag">AUTOMATED ALPHA PARTICLE IRRADIATOR</string>
+    <string name="barc_tag">Technology by BARC </string>
+    <string name="gd_tag">Engineered &amp; Marketed by GENERAL DATUM</string>
+
+    <string-array name="roles_array">
+        <item>User</item>
+        <!--        <item>Operator</item>-->
+        <!--        <item>Viewer</item>-->
+    </string-array>
+    <string name="local_prompt"><![CDATA[device> ]]></string>
+    <string name="info_text">Please plug-in some Android-device into USB that has the AlphaSoft External app installed</string>
+</resources>

@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/application_bg"
+    tools:context="com.example.alphasoft.view.AdminActivity">
+
+    <!-- Navigation View -->
+    <!--<com.google.android.material.navigation.NavigationView
+        android:id="@+id/nav_view"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        app:menu="@menu/admin_menu" />-->
+
+    <!-- Fragment Container -->
+    <!--<FrameLayout
+        android:id="@+id/admin_fragment_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />-->
+
+    <!-- Title at the top center -->
+
+    <!-- Real-time Date and Time at the top right -->
+    <!-- Brightness Slider Container -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/brightnessCard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="8dp"
+        android:background="@color/violet_bg"
+        android:rotation="-90"
+        android:visibility="gone"
+        android:padding="16dp"
+        app:layout_constraintBottom_toTopOf="@id/btnBrightness"
+        app:layout_constraintStart_toStartOf="@+id/btnBrightness"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/btnBrightness">
+
+        <!-- Vertical LinearLayout to stack the SeekBar and ImageButton -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <!-- Brightness SeekBar -->
+            <SeekBar
+                android:id="@+id/brightnessSeekBar"
+                android:layout_width="500dp"
+                android:layout_height="40dp"
+                android:max="255"
+                android:thumbOffset="1dp"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:background="@color/navy_blue"
+                android:padding="10dp"
+                android:progressDrawable="@drawable/seekbar_progress"
+                android:thumb="@drawable/seekbar_thumb" />
+
+            <!-- Date and Time Button -->
+            <ImageButton
+                android:id="@+id/screensaverButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/baseline_lock_24"
+                app:cardCornerRadius="12dp"
+                android:rotation="90" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Floating Action Button -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/btnBrightness"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:src="@drawable/baseline_brightness_6_24"
+        app:backgroundTint="@color/lavendar"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/fragment"/>
+    <!-- Overlay to detect outside clicks -->
+    <View
+        android:id="@+id/brightnessOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent"
+        android:visibility="gone"/><!-- Semi-transparent -->
+
+    <!-- Vertical menu with four icons on the left side -->
+    <TextView
+        android:id="@+id/pageTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:text="Helium Settings"
+        android:textColor="@android:color/black"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="30dp"
+        app:layout_constraintBottom_toTopOf="@+id/fragment"
+        app:layout_constraintEnd_toEndOf="@+id/fragment"
+        app:layout_constraintStart_toStartOf="@+id/fragment"
+        tools:ignore="MissingConstraints" />
+
+    <TextView
+        android:id="@+id/dateTimeTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:text="Loading time..."
+        android:textColor="@android:color/black"
+        android:textSize="25sp"
+        app:layout_constraintBottom_toBottomOf="@+id/pageTitle"
+        app:layout_constraintEnd_toEndOf="@+id/fragment"
+        app:layout_constraintTop_toTopOf="@+id/pageTitle" />
+
+    <LinearLayout
+        android:id="@+id/verticalMenu"
+        android:layout_width="110dp"
+        android:layout_height="420dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:background="@drawable/curvy_background"
+        app:layout_constraintBottom_toBottomOf="@+id/fragment"
+        app:layout_constraintTop_toTopOf="@+id/fragment"
+        tools:ignore="MissingConstraints">
+
+        <!-- First icon (Helium Settings) -->
+        <ImageButton
+            android:id="@+id/iconSystemSettings"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:layout_marginBottom="20dp"
+            android:layout_marginTop="40dp"
+            android:background="@drawable/helium_settings_hlbg"
+            android:contentDescription="@string/helium_settings"
+            android:src="@drawable/device_configuration_on" />
+
+        <!-- Second icon (System Settings) -->
+        <ImageButton
+            android:id="@+id/iconUserSettings"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:layout_marginBottom="20dp"
+            android:background="?android:attr/selectableItemBackground"
+            android:contentDescription="@string/system_settings"
+            android:src="@drawable/user_settings" />
+
+        <!-- Third icon (Irradiation Settings) -->
+        <ImageButton
+            android:id="@+id/iconUserDetails"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:layout_marginBottom="20dp"
+            android:visibility="gone"
+            android:background="?android:attr/selectableItemBackground"
+            android:contentDescription="@string/irradiation_settings"
+            android:src="@drawable/baseline_view_list_24" />
+
+        <!-- Fourth icon (User Settings) -->
+        <ImageButton
+            android:id="@+id/iconViewLogSettings"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:layout_marginBottom="20dp"
+            android:background="?android:attr/selectableItemBackground"
+            android:contentDescription="@string/user_settings"
+            android:src="@drawable/view_log" />
+        <!-- Fourth icon (User Settings) -->
+        <ImageButton
+            android:id="@+id/iconAdmin"
+            android:layout_width="65dp"
+            android:layout_height="65dp"
+            android:layout_marginBottom="40dp"
+            android:enabled="false"
+            android:background="?android:attr/selectableItemBackground"
+            android:contentDescription="Admin Settings"
+            android:src="@drawable/baseline_admin_panel_settings_24" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/fragment"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="100dp"
+        android:layout_marginBottom="100dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/verticalMenu"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/usernameLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="10dp"
+        android:layout_marginStart="10dp"
+        android:gravity="start"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <!-- Main User Button -->
+            <!-- <ImageButton
+               android:id="@+id/userImageButton"
+               android:layout_width="wrap_content"
+               android:layout_height="wrap_content"
+               android:layout_marginStart="20dp"
+               android:src="@drawable/baseline_person_24"
+               android:background="?android:attr/selectableItemBackground"
+               android:layout_marginEnd="10dp" />-->
+            <Button
+                android:id="@+id/userButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="User"
+                android:textSize="25sp"
+                android:padding="10dp"
+                android:drawableTop="@drawable/baseline_person_24"
+                android:background="?android:attr/selectableItemBackground" />
+
+            <!-- Settings Button -->
+            <Button
+                android:id="@+id/settingsButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Settings"
+                android:enabled="false"
+                android:textSize="25sp"
+                android:drawableTop="@drawable/user_settings"
+                android:background="?android:attr/selectableItemBackground"
+                android:visibility="gone"
+                android:padding="10dp"/>
+
+            <!-- Logout Button -->
+            <Button
+                android:id="@+id/logOutButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Logout"
+                android:textSize="25sp"
+                android:drawableTop="@drawable/baseline_logout_24"
+                android:background="?android:attr/selectableItemBackground"
+                android:visibility="gone"
+                android:padding="10dp"/>
+
+        </LinearLayout>
+
+        <!-- <TextView
+            android:id="@+id/username"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/navy_blue"
+            android:layout_marginTop="12dp"
+            android:text="User name"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            tools:ignore="MissingConstraints" />-->
+        <!--  <ImageButton
+           android:id="@+id/logOutButton"
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:layout_marginStart="20dp"
+           android:src="@drawable/baseline_logout_24"
+           android:background="?android:attr/selectableItemBackground"
+           android:layout_marginEnd="10dp" />-->
+
+    </LinearLayout>
+    <!-- Semi-transparent overlay to block background clicks (Initially hidden) -->
+    <View
+        android:id="@+id/overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000"
+        android:visibility="gone"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+    <!-- Confirmation layout (Initially hidden) -->
+    <LinearLayout
+        android:id="@+id/logoutConfirmationLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="50dp"
+        android:visibility="gone"
+        android:background="@drawable/rpm_containerbg"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/logoutConfirmText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp"
+            android:textColor="@color/white"
+            android:text="Are you sure you want to logout?"
+            android:textSize="30sp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="50dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/confirm"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="120dp"
+                android:layout_marginEnd="75dp"
+                android:textSize="25sp"
+                android:text="Confirm" />
+
+            <Button
+                android:id="@+id/cancel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="25sp"
+                android:text="Cancel" />
+        </LinearLayout>
+    </LinearLayout>
+    <!-- Confirmation layout (Initially hidden) -->
+</androidx.constraintlayout.widget.ConstraintLayout>

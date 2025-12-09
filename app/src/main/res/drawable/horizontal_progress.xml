@@ -1,0 +1,21 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Background of the progress bar -->
+    <item android:id="@android:id/background">
+        <shape>
+            <solid android:color="#FFFFFF"/> <!-- Light gray background -->
+            <corners android:radius="16dp"/> <!-- Curved edges -->
+        </shape>
+    </item>
+
+    <!-- Progress fill (Gas-filling effect) -->
+    <item android:id="@android:id/progress">
+        <clip android:clipOrientation="horizontal" android:gravity="left">
+            <shape>
+                <solid android:color="@color/helium_fill"/> <!-- Keep original color -->
+                <corners android:radius="16dp"/> <!-- Curved edges -->
+            </shape>
+        </clip>
+    </item>
+
+</layer-list>

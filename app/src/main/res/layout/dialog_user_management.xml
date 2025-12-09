@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="User Management"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"/>
+
+    <TableLayout
+        android:id="@+id/tableLayoutUsers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="*">
+
+        <TableRow
+            android:background="#CCCCCC"
+            android:padding="8dp">
+            <TextView
+                android:text="S.No"
+                android:textStyle="bold"/>
+            <TextView
+                android:text="Name"
+                android:textStyle="bold"/>
+            <TextView
+                android:text="Role"
+                android:textStyle="bold"/>
+            <TextView
+                android:text="Actions"
+                android:textStyle="bold"/>
+        </TableRow>
+        <!-- Rows will be dynamically added here -->
+    </TableLayout>
+
+    <Button
+        android:id="@+id/btnAddUser"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add New User"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>

@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:id="@+id/RPMContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/rpm_containerbg"
+        android:orientation="vertical"
+        android:padding="30dp"
+        app:layout_constraintBottom_toTopOf="@id/buttonContainer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <!-- Use vertical orientation to stack RPM1 and RPM2 -->
+        <!-- EditText for RPM2 -->
+
+        <TextView
+            android:id="@+id/motorsettings"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_gravity="center"
+            android:text="Motor Settings"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/RPM1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="30dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <!-- Label for RPM1 -->
+            <TextView
+                android:id="@+id/labelText1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="55dp"
+                android:text="@string/enter_rpm1"
+                android:textColor="@color/white"
+                android:textAlignment="viewEnd"
+                android:textSize="25sp" />
+
+            <EditText
+                android:id="@+id/sendText1"
+                android:layout_width="120dp"
+                android:text="200"
+                android:layout_height="wrap_content"
+                android:background="@drawable/button_background_open"
+                android:textAlignment="center"
+                android:layout_marginStart="105dp"
+                android:textSize="25sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/RPM2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/RPM1"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="30dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/labelText2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:layout_marginEnd="20dp"
+                android:text="@string/enter_rpm2"
+                android:textAlignment="viewEnd"
+                android:textSize="25sp" />
+
+            <EditText
+                android:id="@+id/sendText2"
+                android:layout_width="120dp"
+                android:text="88"
+                android:layout_height="wrap_content"
+                android:background="@drawable/button_background_open"
+                android:textAlignment="center"
+                android:layout_marginStart="103dp"
+                android:textSize="25sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/MFC"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/RPM1"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="30dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/labelText3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:textColor="@color/white"
+                android:text="Enter Helium flow rate(ml/min)"
+                android:textAlignment="viewEnd"
+                android:textSize="25sp" />
+
+            <EditText
+                android:id="@+id/sendText3"
+                android:layout_width="120dp"
+                android:text="150"
+                android:layout_height="wrap_content"
+                android:background="@drawable/button_background_open"
+                android:textAlignment="center"
+                android:layout_marginStart="9dp"
+                android:textSize="25sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/TIming"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/RPM1"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="30dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/labelText4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:textColor="@color/white"
+                android:text="Enter Helium flushing duration"
+                android:textAlignment="viewEnd"
+                android:textSize="25sp" />
+
+            <TextView
+                android:id="@+id/sendText4"
+                android:layout_width="120dp"
+                android:text="00:00:10"
+                android:layout_height="wrap_content"
+                android:background="@drawable/button_background_open"
+                android:textAlignment="center"
+                android:layout_marginStart="20dp"
+                android:textSize="25sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/buttonContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/shutterContainer"
+        android:background="@drawable/rpm_containerbg"
+        android:gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="@id/RPMContainer"
+        app:layout_constraintEnd_toEndOf="@id/RPMContainer"
+        app:layout_constraintTop_toBottomOf="@+id/RPMContainer"
+        app:layout_constraintVertical_bias="0.287">
+
+        <Button
+            android:id="@+id/saveSettings"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rounded_rectangle"
+            android:text="SAVE SETTINGS"
+            android:textSize="25sp" />
+
+
+        <Button
+            android:id="@+id/resetButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:background="@drawable/rounded_rectangle"
+            android:text="RESET DATA"
+            android:textSize="25sp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/samplenameLayout"
+        android:layout_width="350dp"
+        android:layout_height="100dp"
+        android:layout_below="@id/buttonContainer"
+        android:background="@drawable/rpm_containerbg"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="15dp"
+        tools:layout_editor_absoluteX="4dp"
+        tools:layout_editor_absoluteY="587dp"
+        android:visibility="gone"
+        tools:ignore="MissingConstraints">
+
+        <!-- Label for RPM1 -->
+        <TextView
+            android:id="@+id/samplenameTextview"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="45dp"
+            android:text="@string/enter_test_name"
+            android:textAlignment="viewEnd"
+            android:textSize="25sp" />
+
+        <EditText
+            android:id="@+id/samplenameEditText"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/button_background_open"
+            android:cursorVisible="false"
+            android:textAlignment="center"
+            android:textSize="25sp"
+            tools:ignore="DuplicateIds" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/shutterContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="230dp"
+        android:background="@drawable/rpm_containerbg"
+        android:orientation="vertical"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="@id/RPMContainer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/RPMContainer"
+        app:layout_constraintTop_toTopOf="@id/RPMContainer"
+        app:layout_constraintVertical_bias="0.331"
+        android:visibility="gone">
+
+        <!-- Shutter Settings Title -->
+        <TextView
+            android:id="@+id/shuttersettings"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="10dp"
+            android:text="Shutter Settings"
+            android:textColor="@android:color/black"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <!-- Mode Selection Layout -->
+        <LinearLayout
+            android:id="@+id/modelayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:gravity="center"
+            android:orientation="horizontal"> <!-- Center vertically -->
+
+            <!-- Auto Text on the left side -->
+            <TextView
+                android:id="@+id/autoText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="25dp"
+                android:background="@drawable/button_background_open"
+                android:text="@string/auto"
+                android:textSize="25sp"
+                android:textStyle="bold" />
+
+            <!-- Switch in the middle -->
+            <Switch
+                android:id="@+id/modeSwitch"
+                android:layout_width="50dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="15dp"
+                android:showText="false"
+                android:thumbTint="@color/switch_thumb_selector"
+                android:trackTint="@color/switch_track_selector" />
+
+            <!-- Manual Text on the right side -->
+            <TextView
+                android:id="@+id/manualText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/manual"
+                android:textSize="25sp" />
+        </LinearLayout>
+
+        <!-- Time Set Layout -->
+        <LinearLayout
+            android:id="@+id/timeset"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/timeTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="30dp"
+                android:layout_marginEnd="16dp"
+                android:background="@drawable/border_background"
+                android:gravity="center"
+                android:hint="Select Exposure Time"
+                android:padding="8dp"
+                android:textSize="20sp"
+                android:visibility="gone" /> <!-- Margin to separate from the button -->
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/exposuretime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="3dp"
+            android:layout_marginTop="3dp"
+            android:background="@drawable/border_background"
+            android:gravity="center"
+            android:hint="@string/select_exposure_time"
+            android:padding="8dp"
+            android:textSize="25sp"
+            android:visibility="visible" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/buttonContainer2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/shutterContainer"
+        android:background="@drawable/rpm_containerbg"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/buttonContainer"
+        app:layout_constraintEnd_toEndOf="@id/shutterContainer"
+        app:layout_constraintStart_toStartOf="@id/shutterContainer"
+        app:layout_constraintTop_toTopOf="@+id/buttonContainer"
+        app:layout_constraintVertical_bias="0.506">
+
+        <Button
+            android:id="@+id/gotoIrradiationPage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rounded_rectangle"
+            android:text="GO TO IRRADIATION"
+            android:textSize="25sp"
+            android:enabled="false"/>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,254 @@
+<resources>
+    <!-- Margins -->
+    <dimen name="margin_small">4dp</dimen>
+    <dimen name="margin_medium">8dp</dimen>
+    <dimen name="margin_large">16dp</dimen>
+    <dimen name="margin_negative_medium">-8dp</dimen>
+    <dimen name="margin_negative_large">-16dp</dimen>
+
+    <!-- Padding -->
+    <dimen name="padding_small">8dp</dimen>
+
+    <!-- Logo sizes -->
+    <dimen name="logo_small_width">60dp</dimen>
+    <dimen name="logo_small_height">60dp</dimen>
+    <dimen name="logo_large_width">120dp</dimen>
+    <dimen name="logo_large_height">120dp</dimen>
+    <dimen name="logo_login_width">40dp</dimen>
+    <dimen name="logo_login_height">40dp</dimen>
+    <dimen name="logo_side_width">160dp</dimen>
+    <dimen name="logo_side_height">160dp</dimen>
+
+    <!-- Login card -->
+    <dimen name="login_card_width">300dp</dimen>
+    <dimen name="input_container_width">250dp</dimen>
+    <dimen name="input_field_width">180dp</dimen>
+    <dimen name="button_width">120dp</dimen>
+
+    <!-- Elevation -->
+    <dimen name="elevation_high">8dp</dimen>
+
+    <!-- Text sizes -->
+    <dimen name="title_text_large">20sp</dimen>
+    <dimen name="title_text_medium">16sp</dimen>
+    <dimen name="text_medium">14sp</dimen>
+    <dimen name="text_small">12sp</dimen>
+    <dimen name="text_padding">5sp</dimen>
+    <dimen name="title_marginTop">30dp</dimen>
+
+    <dimen name="elevation_very_high">30dp</dimen>
+    <dimen name="margin_fab_end">40dp</dimen>
+    <dimen name="padding_icon">15dp</dimen>
+
+    <dimen name="brightness_card_corner_radius">12dp</dimen>
+    <dimen name="brightness_card_elevation">8dp</dimen>
+    <dimen name="brightness_card_padding">16dp</dimen>
+
+    <dimen name="brightness_seekbar_width">300dp</dimen>
+    <dimen name="brightness_seekbar_height">36dp</dimen>
+    <dimen name="brightness_seekbar_margin">6dp</dimen>
+    <dimen name="brightness_seekbar_padding">10dp</dimen>
+    <dimen name="brightness_seekbar_thumb_offset">1dp</dimen>
+
+    <!-- Dialog text sizes -->
+    <dimen name="dialog_text_title">12sp</dimen>
+    <dimen name="dialog_text_message">10sp</dimen>
+    <dimen name="dialog_text_button">10sp</dimen>
+
+    <!-- Dialog paddings and margins -->
+    <dimen name="dialog_margin_top">24dp</dimen>
+    <dimen name="dialog_margin_side">16dp</dimen>
+    <dimen name="dialog_button_height">48dp</dimen>
+
+    <dimen name="dialog_padding">16dp</dimen>
+    <dimen name="dialog_margin_xsmall">4dp</dimen>
+    <dimen name="dialog_margin_small">8dp</dimen>
+    <dimen name="dialog_margin_medium">16dp</dimen>
+    <dimen name="dialog_margin_large">20dp</dimen>
+    <dimen name="dialog_margin_xlarge">30dp</dimen>
+
+    <dimen name="dialog_title_text">22sp</dimen>
+    <dimen name="dialog_input_text">16sp</dimen>
+    <dimen name="dialog_button_text">16sp</dimen>
+
+    <dimen name="dialog_input_padding">12dp</dimen>
+    <dimen name="dialog_button_padding">10dp</dimen>
+    <dimen name="dialog_icon_padding">8dp</dimen>
+
+<!--    <dimen name="logo_small_width">80dp</dimen>
+    <dimen name="logo_small_height">80dp</dimen>
+    <dimen name="logo_large_width">220dp</dimen>
+    <dimen name="logo_large_height">120dp</dimen>-->
+    <dimen name="logo_right_width">150dp</dimen>
+    <dimen name="logo_right_height">140dp</dimen>
+
+    <dimen name="title_large_text">20sp</dimen>
+    <dimen name="title_medium_text">18sp</dimen>
+    <dimen name="title_small_text">14sp</dimen>
+
+<!--    <dimen name="margin_small">8dp</dimen>
+    <dimen name="margin_medium">16dp</dimen>
+    <dimen name="margin_large">24dp</dimen>-->
+    <dimen name="margin_medium_large">32dp</dimen>
+    <dimen name="margin_negative">-20dp</dimen>
+    <dimen name="margin_negative_small">-10dp</dimen>
+<!--
+    <dimen name="margin_negative_large">-60dp</dimen>
+-->
+    <dimen name="layout_padding">16dp</dimen>
+    <dimen name="layout_padding_fragment">8dp</dimen>
+<!--    <dimen name="button_width">180dp</dimen>-->
+    <dimen name="button_height">60dp</dimen>
+    <dimen name="button_text">16sp</dimen>
+    <dimen name="button_padding">12dp</dimen>
+    <dimen name="button_margin">8dp</dimen>
+
+    <dimen name="dialog_text_size">18sp</dimen>
+    <dimen name="dialog_button_text_size">16sp</dimen>
+
+    <!-- Text sizes User layout-->
+    <dimen name="text_xlarge_user_layout">20sp</dimen>
+    <dimen name="text_large_user_layout">18sp</dimen>
+    <dimen name="text_medium_user_layout">16sp</dimen>
+    <dimen name="text_small_user_layout">14sp</dimen>
+
+    <!-- Common element sizes -->
+    <dimen name="button_height_user_layout">50dp</dimen>
+    <dimen name="button_width_user_layout">120dp</dimen>
+    <dimen name="icon_size">80dp</dimen>
+    <dimen name="seekbar_height">30dp</dimen>
+    <dimen name="seekbar_width">250dp</dimen>
+
+    <!-- fragment container -->
+    <dimen name="fragment_height_alt">260dp</dimen>
+    <dimen name="fragment_width_alt">700dp</dimen> <!-- Example fixed 325 -->
+<!--    <dimen name="fragment_width_alt_scroll">700dp</dimen>
+    <dimen name="fragment_height_alt_scroll">700dp</dimen>-->
+
+    <dimen name="fragment_margin_top_alt">12dp</dimen>
+    <dimen name="fragment_margin_start_alt">12dp</dimen>
+    <dimen name="fragment_padding_alt">8dp</dimen>
+
+    <dimen name="username_margin_bottom_alt">8dp</dimen>
+    <dimen name="username_margin_start_alt">8dp</dimen>
+
+    <dimen name="button_text_size_alt">14sp</dimen>
+    <dimen name="button_padding_alt">8dp</dimen>
+
+    <dimen name="navigation_margin_bottom_alt">10dp</dimen>
+
+    <dimen name="nav_button_width_alt">100dp</dimen>
+    <dimen name="nav_button_height_alt">44dp</dimen>
+    <dimen name="nav_button_padding_alt">8dp</dimen>
+    <dimen name="nav_button_text_size_alt">14sp</dimen>
+    <dimen name="nav_space_width_alt">400dp</dimen>
+    <dimen name="back_text_padding_start_alt">12dp</dimen>
+    <dimen name="next_text_padding_end_alt">12dp</dimen>
+
+    <!-- Vertical menu-->
+    <dimen name="menu_width_alt">80dp</dimen>
+    <dimen name="menu_height_alt">180dp</dimen>
+    <dimen name="menu_padding_alt">6dp</dimen>
+
+    <dimen name="menu_icon_size_alt">40dp</dimen>
+    <dimen name="menu_icon_margin_top_alt">30dp</dimen>
+    <dimen name="menu_icon_margin_bottom_alt">12dp</dimen>
+
+    <dimen name="menu_icon_size">40dp</dimen>
+
+    <!-- For TimerFragment -->
+        <dimen name="layout_padding_tf">8dp</dimen>
+        <dimen name="container_height">200dp</dimen>
+        <dimen name="container_margin_end">20dp</dimen>
+        <dimen name="container_padding">8dp</dimen>
+
+        <dimen name="title_text_size">18sp</dimen>
+        <dimen name="label_text_size">14sp</dimen>
+        <dimen name="label_margin_bottom">6dp</dimen>
+        <dimen name="value_box_width">80dp</dimen>
+        <dimen name="value_text_size">20sp</dimen>
+        <dimen name="input_output_spacing">8dp</dimen>
+
+        <dimen name="set_button_margin_left">12dp</dimen>
+        <dimen name="button_width_tf">90dp</dimen>
+        <dimen name="button_text_size">16sp</dimen>
+        <dimen name="button_margin_top">12dp</dimen>
+
+        <dimen name="progress_container_padding">4dp</dimen>
+        <dimen name="progress_width">180dp</dimen>
+        <dimen name="progress_height">180dp</dimen>
+        <dimen name="timer_text_size">16sp</dimen>
+
+        <dimen name="rpm_margin_top">12dp</dimen>
+    <!-- Action fragment -->
+    <!-- Container sizes -->
+    <dimen name="rpm_container_width_af">320dp</dimen>
+    <dimen name="shutter_container_width_af">280dp</dimen>
+    <dimen name="container_margin_end_af">10dp</dimen>
+
+    <!-- Button sizes -->
+    <dimen name="button_width_af">120dp</dimen>
+<!--    <dimen name="button_height_af">wrap_content</dimen>-->
+
+    <!-- Text sizes -->
+    <dimen name="title_text_size_af">22sp</dimen>
+    <dimen name="label_text_size_af">18sp</dimen>
+    <dimen name="normal_text_size_af">16sp</dimen>
+
+    <!-- Progress/Bar heights -->
+    <dimen name="bar_height_af">35dp</dimen>
+
+    <!-- Margins -->
+    <dimen name="margin_small_af">5dp</dimen>
+    <dimen name="margin_medium_af">10dp</dimen>
+    <dimen name="margin_large_af">20dp</dimen>
+
+    <dimen name="showstartPopup_message_text_size">18sp</dimen>
+    <dimen name="showstartPopup_button_text_size">16sp</dimen>
+
+    <dimen name="showConfirmationDialog_title_text_size">18sp</dimen>
+    <dimen name="showConfirmationDialog_message_text_size">16sp</dimen>
+    <dimen name="showConfirmationDialog_button_text_size">16sp</dimen>
+
+    <dimen name="showFlowRateInputDialog_padding_left">24dp</dimen>
+    <dimen name="showFlowRateInputDialog_padding_top">16dp</dimen>
+    <dimen name="showFlowRateInputDialog_padding_right">24dp</dimen>
+    <dimen name="showFlowRateInputDialog_padding_bottom">8dp</dimen>
+
+    <!-- Text sizes -->
+    <dimen name="showFlowRateInputDialog_title_text_size">18sp</dimen>
+    <dimen name="showFlowRateInputDialog_edittext_text_size">16sp</dimen>
+    <dimen name="showFlowRateInputDialog_button_text_size">16sp</dimen>
+
+    <!-- Layout paddings -->
+    <dimen name="askPasswordAndAuthenticate_layout_padding_left">24dp</dimen>
+    <dimen name="askPasswordAndAuthenticate_layout_padding_top">16dp</dimen>
+    <dimen name="askPasswordAndAuthenticate_layout_padding_right">24dp</dimen>
+    <dimen name="askPasswordAndAuthenticate_layout_padding_bottom">12dp</dimen>
+
+    <!-- Eye icon padding -->
+    <dimen name="askPasswordAndAuthenticate_eye_padding_left">12dp</dimen>
+    <dimen name="askPasswordAndAuthenticate_eye_padding_top">0dp</dimen>
+    <dimen name="askPasswordAndAuthenticate_eye_padding_right">0dp</dimen>
+    <dimen name="askPasswordAndAuthenticate_eye_padding_bottom">0dp</dimen>
+
+    <!-- Text sizes -->
+    <dimen name="askPasswordAndAuthenticate_title_text_size">18sp</dimen>
+    <dimen name="askPasswordAndAuthenticate_edittext_text_size">16sp</dimen>
+    <dimen name="askPasswordAndAuthenticate_button_text_size">16sp</dimen>
+
+    <dimen name="userbutton_size">48dp</dimen>
+
+    <dimen name="userSettings_parent_padding">16dp</dimen>
+    <dimen name="userSettings_container_padding">10dp</dimen>
+    <dimen name="userSettings_margin_horizontal">16dp</dimen>
+    <dimen name="userSettings_margin_vertical">10dp</dimen>
+    <dimen name="userSettings_button_padding">8dp</dimen>
+    <dimen name="userSettings_text_size">20sp</dimen>
+
+    <dimen name="useradd_icon_size">30dp</dimen>
+
+    <dimen name="next_button_override">18sp</dimen>
+    <dimen name="authentication_password">18sp</dimen>
+
+</resources>

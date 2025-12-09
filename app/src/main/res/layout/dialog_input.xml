@@ -1,0 +1,28 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/editTextSampleName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter sample name"
+        android:textSize="25sp"
+        android:background="@drawable/rounded_rectangle"
+        android:imeOptions="actionNext"
+        android:singleLine="true"/>
+
+    <EditText
+        android:id="@+id/editTextSampleId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter sample ID"
+        android:textSize="25sp"
+        android:background="@drawable/rounded_rectangle"
+        android:layout_marginTop="10dp"
+        android:imeOptions="actionDone"
+        android:singleLine="true"/>
+</LinearLayout>
